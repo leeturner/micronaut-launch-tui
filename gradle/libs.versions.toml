@@ -1,7 +1,7 @@
 [versions]
 # Kotlin
 kotlin = "2.5.0"
-kapt = "2.4.21"
+kapt = "2.5.0"
 
 # Micronaut
 micronaut-version = "5.2.8"
