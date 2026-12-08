@@ -29,7 +29,6 @@ import strikt.assertions.doesNotContain
 import strikt.assertions.isA
 import strikt.assertions.isEmpty
 import strikt.assertions.isEqualTo
-import strikt.assertions.isNull
 import strikt.assertions.startsWith
 
 @MicronautTest

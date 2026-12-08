@@ -20,7 +20,7 @@ class FileBrowserTest {
                 ProjectFile("gradlew.bat", "@echo off\r\nset X=1\r\n"),
                 ProjectFile("src/main/resources/application.properties", "x=y\n"),
                 ProjectFile("empty.txt", ""),
-                ProjectFile("long.txt", "a\n${"x".repeat(25)}\n\tb"),
+                ProjectFile("long.txt", listOf("a", "x".repeat(25), "\tb").joinToString("\n")),
             ),
         )
     private val browser = FileBrowser(preview)
