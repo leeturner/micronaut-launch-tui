@@ -1,12 +1,12 @@
 [versions]
 # Kotlin
-kotlin = "2.4.21"
-kapt = "2.4.21"
+kotlin = "2.5.0"
+kapt = "2.5.0"
 
 # Micronaut
 micronaut-version = "5.2.8"
-micronaut-application = "5.0.2"
-micronaut-openapi = "5.0.2"
+micronaut-application = "5.1.0"
+micronaut-openapi = "5.1.0"
 micronaut-openapi-generator = "7.3.2"
 
 # Plugins
