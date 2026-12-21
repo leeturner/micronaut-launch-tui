@@ -16,7 +16,7 @@ shadow = "9.6.1"
 
 # Libraries
 strikt = "0.35.1"
-arrow = "2.3.0.1"
+arrow = "2.4.0"
 wiremock-micronaut = "0.2.0"
 tamboui = "0.7.0"
 archunit = "1.5.1"
