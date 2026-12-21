@@ -52,6 +52,22 @@ dependencies {
     // The OpenAPI generator is the only thing still on Jackson 2 and Guava; keep them past the open advisories
     "openApiGeneratorClasspath"(platform(libs.jackson2.bom))
     "openApiGeneratorClasspath"(platform(libs.guava.bom))
+
+    // detekt and ktlint bundle the Kotlin analysis API, which pulls in old Guava and OpenTelemetry; keep them past the open advisories.
+    // Constraints, not platforms: any dependency on "detekt" replaces the detekt-cli it adds by default
+    constraints {
+        for (tool in listOf("detekt", "ktlint")) {
+            add(tool, libs.guava)
+            add(tool, libs.opentelemetry.api)
+        }
+    }
+}
+
+// The analysis API also pulls in org.lz4:lz4-java, which is abandoned with open advisories; its fixes ship in the at.yawk.lz4 fork
+configurations.configureEach {
+    resolutionStrategy.dependencySubstitution {
+        substitute(module("org.lz4:lz4-java")).using(module(libs.lz4.java.get().toString()))
+    }
 }
 
 
